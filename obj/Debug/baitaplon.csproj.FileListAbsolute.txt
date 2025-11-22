@@ -1,0 +1,13 @@
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.csproj.AssemblyReference.cache
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\bin\Debug\baitaplon.exe.config
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\bin\Debug\baitaplon.exe
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\bin\Debug\baitaplon.pdb
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.frmLogin.resources
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.Menufrm.resources
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.Properties.Resources.resources
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.Sanphamfrm.resources
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.csproj.GenerateResource.cache
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.csproj.CoreCompileInputs.cache
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.exe
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.pdb
+C:\Users\Tung\Downloads\baitaplonC-_73dctm-master\baitaplonC-_73dctm-master\baitaplon\obj\Debug\baitaplon.Nhacungcapfrm.resources
